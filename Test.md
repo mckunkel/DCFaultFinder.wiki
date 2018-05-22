@@ -1,3 +1,2 @@
 ## Test
-[Testing testing](https://github.com/mckunkel/DCFaultFinder/blob/master/images/OpeningAFile.mov)
-
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/K7t8yQs4iOk "Everything Is AWESOME")
