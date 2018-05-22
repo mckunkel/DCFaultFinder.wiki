@@ -32,3 +32,5 @@ If the user is not on the JLab cluster, the user has the option of just creating
 user has a verison of MySQL built with user as root and null password
 
 please email mkunkel@jlab.org for problems or feature requests
+
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://github.com/mckunkel/DCFaultFinder/blob/master/images/OpeningAFile.mov "Everything Is AWESOME")
