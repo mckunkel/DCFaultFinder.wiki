@@ -12,5 +12,3 @@ Hopefully you will come to love this tool as much as I did writing it.
 - [[Send to CCDB after Categorizing | CCDBI]]
 - [[Send to CCDB from previous MySQL | CCDBII]]
 
-
-## Learn with illustrations
