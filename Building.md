@@ -27,6 +27,6 @@ mvn install:install-file -Dfile=coatjava/lib/clas/coat-libs-5.1-SNAPSHOT.jar -Dg
 </repository>
 </repositories>
 ```
-* Rerun step 3 - 4
+* Rerun step 2
 
  
