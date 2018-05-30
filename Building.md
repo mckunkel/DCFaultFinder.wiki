@@ -9,8 +9,8 @@
        ```
   1. Execute the runDCFaultFinder.pl to run the GUI
     1. ```
-      ./buildPackage.pl
-      ```
+       ./runDCFaultFinder.pl
+       ```
 
 * If you are building the clas12-offline-software from source, the following is needed
 * Once COATJava is built
