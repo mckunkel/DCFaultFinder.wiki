@@ -2,15 +2,15 @@
 * As of writing this, the CLAS12 maven repository was up to date. However there was no software management tool available to ensure this projects CLAS12 dependencies stayed upto date. Therefore it is recommended that the pom.mxl file be changed to point to the latest CLAS12 COATJava needed to analyze data if CLAS12 does not update their Maven repository. See [class12-offline-software](https://github.com/mckunkel/clas12-offline-software) for instructions on how to build the COATJava libraries.
 1. Clone the repository 
 1. In the directory FaultFinder 
-  1. Update pom.xml to latest COATJava
-  1. Execute the buildPackage.pl to build the package on the JLab cluster
-    1. ```
-       ./buildPackage.pl
-       ```
-  1. Execute the runDCFaultFinder.pl to run the GUI
-    1. ```
-       ./runDCFaultFinder.pl
-       ```
+    1. Update pom.xml to latest COATJava
+    1. Execute the buildPackage.pl to build the package on the JLab cluster
+        1. ```
+           ./buildPackage.pl
+           ```
+    1. Execute the runDCFaultFinder.pl to run the GUI
+        1. ```
+           ./runDCFaultFinder.pl
+           ```
 
 * If you are building the clas12-offline-software from source, the following is needed
 * Once COATJava is built
