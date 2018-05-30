@@ -3,10 +3,16 @@
 * _If building on the JLab cluster for the first time, it is needed to run_** ``` perl setupMaven.pl ```  
 
 1. Clone the repository 
-1. Update pom.xml to latest COATJava
-1. Perform a ``` mvn package ``` in the main directory of the project (i.e. where the pom.xml file is)
-1. There will be a jar file in the target directory /target/DCFaultFinderApp-jar-with-dependencies.jar
-1. Run this jar as java -jar DCFaultFinderApp-jar-with-dependencies.jar
+1. In the directory FaultFinder 
+  1. Update pom.xml to latest COATJava
+  1. Execute the buildPackage.pl to build the package on the JLab cluster
+    1. ```
+      ./buildPackage.pl
+      ```
+  1. Execute the runDCFaultFinder.pl to run the GUI
+    1. ```
+      ./buildPackage.pl
+      ```
 
 * If you are building the clas12-offline-software from source, the following is needed
 * Once COATJava is built
