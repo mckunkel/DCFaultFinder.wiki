@@ -1,10 +1,10 @@
-## Install Maven 3 is not already installed
+## Install Maven 3 if not already installed
 1. Since 10.6.8 MacOSx Snow Leopard Mac OS X comes with Apache Maven 3 built in
 1. If there is no current build, the best (authors opinion) method to install Apache Maven 3 is through homebrew
     1. Install homebrew [Homebrew](https://brew.sh/)
     1. Install Apache maven 3 `brew install maven`
 
-## Install MySQL is not already installed
+## Install MySQL if not already installed
 1. [MySQL install link](https://dev.mysql.com/doc/refman/5.7/en/osx-installation.html)
 ### The DCFaultFinder is set up to use the credentials of
     1. localhost:3306
