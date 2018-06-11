@@ -1,4 +1,3 @@
-# Instructions for using the DCFaultFinder on MacOS
 ## Install Maven 3 is not already installed
 1. Since 10.6.8 MacOSx Snow Leopard Mac OS X comes with Apache Maven 3 built in
 1. If there is no current build, best (authors opinion) method to install Apache Maven 3 is through homebrew
