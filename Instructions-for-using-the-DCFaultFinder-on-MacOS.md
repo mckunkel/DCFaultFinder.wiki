@@ -1,6 +1,6 @@
 ## Install Maven 3 is not already installed
 1. Since 10.6.8 MacOSx Snow Leopard Mac OS X comes with Apache Maven 3 built in
-1. If there is no current build, best (authors opinion) method to install Apache Maven 3 is through homebrew
+1. If there is no current build, the best (authors opinion) method to install Apache Maven 3 is through homebrew
     1. Install homebrew [Homebrew](https://brew.sh/)
     1. Install Apache maven 3 `brew install maven`
 
